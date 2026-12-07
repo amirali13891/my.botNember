@@ -14,7 +14,7 @@ from telethon import TelegramClient
 from telethon.sessions import StringSession
 from telethon.errors import SessionPasswordNeededError
 
-BOT_TOKEN = "9002271720:AAHFjTnbfv0gQHGgTXtLlRilkx0LEMHL8SE"
+BOT_TOKEN = "9114202377:AAFax6MVjTyWigPNXoUFdCMeImrUctgqJqo"
 OWNER_ID = 8264228802
 OWNER_USERNAME = "@gahtl"
 ADMIN_ID = 7260131929
@@ -26,8 +26,8 @@ REPORT_CHANNEL_LINK = "https://t.me/Purchasereportskhan"
 REPORT_CHANNEL_ID = "-1004383972134"
 GUIDE_CHANNEL_LINK = "https://t.me/+AYb_FLKESTpkZDE0"
 DB_PATH = os.getenv("DB_PATH", "bot.db")
-FORCE_JOIN_1 = "@Group_SHOP_KhaN"
-FORCE_JOIN_2 = "@SHOP_Number_KhaN"
+FORCE_JOIN_1 = "@Group_SHOP_Reverse"
+FORCE_JOIN_2 = "@TEAM_REVERSE_SHOP"
 CARD_NUMBER = "6219861885186253"
 CARD_HOLDER = "هوشیار"
 
